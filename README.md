@@ -1,2 +1,2 @@
 # Enhanced_MAE
-An enhanced MAE for CSI prediction
+An enhanced MAE framework for CSI prediction
